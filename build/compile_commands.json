@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/gold_cat8/Desktop/Lumi-voice-helper/build",
+  "command": "C:\\llvm-mingw-20260421-ucrt-x86_64\\bin\\clang++.exe  @CMakeFiles/Lumi-voicehelper.dir/includes_CXX.rsp -g -o CMakeFiles\\Lumi-voicehelper.dir\\main.cpp.obj -c C:\\Users\\gold_cat8\\Desktop\\Lumi-voice-helper\\source\\main.cpp",
+  "file": "C:/Users/gold_cat8/Desktop/Lumi-voice-helper/source/main.cpp",
+  "output": "CMakeFiles/Lumi-voicehelper.dir/main.cpp.obj"
+}
+]

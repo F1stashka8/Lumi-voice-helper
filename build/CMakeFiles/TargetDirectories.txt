@@ -1,0 +1,3 @@
+C:/Users/gold_cat8/Desktop/Lumi-voice-helper/build/CMakeFiles/Lumi-voicehelper.dir
+C:/Users/gold_cat8/Desktop/Lumi-voice-helper/build/CMakeFiles/edit_cache.dir
+C:/Users/gold_cat8/Desktop/Lumi-voice-helper/build/CMakeFiles/rebuild_cache.dir

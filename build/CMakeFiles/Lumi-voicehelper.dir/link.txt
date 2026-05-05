@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\Lumi-voicehelper.dir/objects.a
+C:\llvm-mingw-20260421-ucrt-x86_64\bin\llvm-ar.exe qc CMakeFiles\Lumi-voicehelper.dir/objects.a @CMakeFiles\Lumi-voicehelper.dir\objects1.rsp
+C:\llvm-mingw-20260421-ucrt-x86_64\bin\clang++.exe -g -Wl,--whole-archive CMakeFiles\Lumi-voicehelper.dir/objects.a -Wl,--no-whole-archive -o Lumi-voicehelper.exe -Wl,--out-implib,libLumi-voicehelper.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Lumi-voicehelper.dir\linkLibs.rsp
